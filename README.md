@@ -1,4 +1,4 @@
-# Mini Printer X6h
+# open-x6h
 
 Печать текста и фотографий на термопринтере X6h через Bluetooth LE в Linux. Ширина печати — 384 точки. Текст рисуется шрифтом на компьютере, поэтому можно печатать кириллицу.
 
@@ -7,8 +7,8 @@
 Понадобятся Python 3.11+, BlueZ, Bluetooth-адаптер с BLE и шрифт DejaVu Sans. На системах с `busctl` скрипт пытается явно выбрать BLE для устройств, поддерживающих также Bluetooth Classic.
 
 ```bash
-git clone https://github.com/Xeforo/mini-printer-x6.git
-cd mini-printer-x6
+git clone https://github.com/Xeforo/open-x6h.git
+cd open-x6h
 python3 -m venv .venv
 .venv/bin/python -m pip install -r requirements.txt
 ```
